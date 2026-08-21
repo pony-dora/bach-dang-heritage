@@ -1,0 +1,562 @@
+header {
+  background-color: #4B5694;
+  width: 100%;
+  height: 100px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  transition: height 0.9s ease;
+}
+
+body{
+    background-color: #EAE0CF;
+    font-family:monospace;
+    margin:0;
+    overflow-x:hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#heroSection{
+  scroll-margin-top: 85px;
+}
+
+#strategySection, #historySection{
+  scroll-margin-top: 35px;
+}
+
+#simulationSection{
+  scroll-margin-top: 85px
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  height: 100%;
+  gap: 50px;
+  padding-top: 40px;
+  transition: all 0.9s ease; 
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 20px;
+  color: #111844;
+  padding: 5px;
+  font-family: monospace;
+
+  transition: font-size 0.9s ease, padding 0.9s ease;
+}
+
+nav a:hover {
+  text-decoration:underline;
+}
+
+nav a.active {
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+header.small-nav {
+    height: 60px;
+}
+
+header.small-nav nav {
+    gap: 30px;
+    padding-top: 15px;
+}
+
+header.small-nav nav a {
+    font-size: 15px;
+}
+
+header.small-nav .language-switcher {
+    top: 3px;
+    right: 15px;
+    font-size: 11px;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 20px;
+  color: #111844;
+  padding: 5px;
+  font-family: monospace;
+}
+
+.language-switcher {
+  position:absolute;
+  top: 10px;
+  right: 25px;
+  font-size: 14px;
+  color: #111844;
+  transition: top 0.9s ease, right 0.9s ease, font-size 0.9s ease;
+}
+
+h1{
+    color: hsl(210, 100%, 20%);
+    font-size: 25px;
+}
+
+.hero-section{
+    position: relative;
+    width: 100%;
+    height: 75vh;         
+    overflow: hidden;
+    margin-top: 100px;   
+}
+
+.hero-section img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;  
+    display: block;
+}
+
+.hero-content{
+    position:absolute;
+    top:68%;
+    left:1%;
+    color:#7288AE;
+    max-width:540px;
+    background-color: rgba(234, 224, 207, 0.7);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+button{
+  background-color: #7288AE;
+  border: 2px solid #111844;
+  border-radius: 5px;
+  height: 30px;
+  color:#111844; 
+  transition: background-color 0.3s ease-in-out, width 0.4s ease;
+
+}
+
+button:hover{
+  background-color: #111844;
+  color:#7288AE;
+  cursor:pointer;
+}
+
+/* .hero-content{
+    position:absolute;
+    top:65%;
+    left:3%;
+    color: white;
+    max-width:540px;
+    
+} */
+
+/* .hero-content p{
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.hero-content h1{
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+} */
+
+.history-section{
+    padding: 50px;
+    scroll-margin-top: 100px;
+    word-spacing: 2px;
+    line-height: 1.6;
+}
+
+.history-image{
+    position: relative;
+    width: 500px;
+    display: block;
+    overflow: visible;
+}
+
+.history-main{
+    border: 6px solid white;
+    padding: 10px;
+    background: white;
+    box-shadow: 6px 6px 0 #4B5694;
+    width: 500px;
+    transition: transform 0.3s ease;
+    
+}
+
+.image-figure:hover .history-decoration{
+    opacity: 1;
+}
+
+.history-decoration{
+    position: absolute;
+    bottom: -150px;
+    right:-380px;
+    width: 220%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.image-figure{
+    display:block;
+    width: 500px; 
+    float: right;
+    margin-right: 30px;
+    margin-bottom: 20px;
+}
+
+.image-source{
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 8px;
+    margin-right: -50px;
+    line-height: 1.4;
+}
+
+.image-source{
+    transition: margin-top 0.3s ease;
+}
+
+.image-figure:hover .history-image img{
+    transform: scale(1.1);
+}
+
+.image-figure:hover .image-source{
+    margin-top: 60px;
+}
+
+.history-content{
+  width:580px;
+}
+
+h3{
+  color:#4B5694;
+  font-size:20px;
+  margin: 0 0 16px;
+}
+
+.history-section p{
+  color:#7288AE;
+  font-size:14px;
+}
+
+.quote{
+   margin-top: 25px;
+}
+
+/* strategy part */
+
+.strategy-section{
+    padding:50px 50px 10px;
+    word-spacing: 2px;
+    line-height: 1.6;
+    margin-top: 0px; /* Adjust the margin-top value */
+    margin-bottom: 100px;
+}
+
+.strategy-description{
+  color:#7288AE;
+  font-size: 14px;
+  margin-bottom:20px;
+}
+
+.strategy-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    align-items: start;
+    row-gap: 50px; 
+    position: relative;
+}
+
+.strategy-card h4{
+  color: #4B5694;
+  font-size: 18px;
+  margin-bottom:8px;
+}
+
+.strategy-card p{
+  color: #7288AE;
+  font-size: 14px;
+  margin-top: 0px;
+  text-align: justify;
+  
+}
+
+.strategy-card {
+    position: relative;
+    width: 300px;
+    height: 260px;
+    min-height: 260px;
+    margin: 0;
+    padding: 20px;
+    box-sizing: content-box;
+}
+
+.strategy-card:nth-child(odd){
+    justify-self: start;
+     margin-left: 60px;
+}
+
+.strategy-card:nth-child(even){
+    justify-self: end;
+     margin-right: 60px;
+}
+
+.strategy-box{
+    position: absolute;
+    width:450%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+/* buttons for the strategy animations */
+.strategy-button{
+    width: 30%;
+    position: absolute;
+    left:89%;
+    top: 65%;
+    cursor: pointer;
+}
+
+.strategy-button-right{
+    width: 30%;
+    position: absolute;
+    right:89%;
+    top: 65%;
+    cursor: pointer;
+}
+
+.coc-ngam{
+  width: 100%;
+  position:absolute;
+  right:305%;
+  top:10px;
+}
+
+.coc-ngam-2{
+  width: 100%;
+  position:absolute;
+  right:207%;
+  top:10px;
+  z-index: -1;
+}
+
+.thuy-trieu{
+  position:absolute;
+  left:310%;
+  bottom:-5%;
+}
+
+.tong-phan-cong{
+  width: 500px;
+  position:absolute;
+  left: 50%;
+  top:6%;
+}
+
+.tong-phan-cong-co{
+   width: 500px;
+  position: absolute;
+  right: 152%; 
+  top:-30%;
+  z-index: -1;
+  transform: rotate(20deg);
+}
+
+.cay-giao{
+  position: absolute;
+  top:-70%;
+  left:-50%;
+  transform: rotate(15deg);
+}
+
+.coc-gif {
+    width: 700px;
+    height: auto;
+    position: absolute;
+    left: 100px;
+    bottom: -70px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 5;
+    max-width: none;
+    min-width: 700px;
+}
+
+.coc-gif.show,
+.thuy-gif.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.strategy-button{
+    z-index: 10;
+}
+
+.thuy-gif {
+    width: 700px;
+    height: auto;
+    position: absolute;
+    right: 195px;
+    bottom: -70px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 5;
+    max-width: none;
+    min-width: 700px;
+}
+
+/* interactive section */
+
+
+.interactive-section{
+  position: relative;
+  width: 1470px;
+  height: 900px;
+}
+
+.interactive-frame{
+  width: 2200px;
+  display: block;
+  margin-top: -250px;
+  margin-left: -365px;
+  transform: none;
+}
+
+.interactive-button{
+  position: absolute;
+  right: 193px;
+  top: 460px;
+  left: auto;
+  width: 25px;
+  max-width: none;
+  height: auto;
+  z-index: 100;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.interactive-button:active{
+    cursor: grabbing;
+}
+
+.interactive-section p{
+  display: inline-block;
+  width: 800px;
+  max-width: 800px;
+  margin: 0 0 0 50px;
+  font-size:14px;
+  color:#7288AE;
+  box-sizing: border-box;
+}
+
+.interactive-section h3{
+  margin-left: 50px;
+  color: #4B5694; 
+}
+
+.interactive-tide-viewport{
+  position: absolute;
+  top: 235px;
+  left: 30px;
+  width: 1410px;
+  height: 520px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.thuy-trieu-interactive-frame{
+  width:1425px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translateY(0);
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.coc-interactive{
+  width: 1000px;
+  position: absolute;
+  left: 180px;
+  top: 0px;
+  z-index: -1;
+}
+
+.thuyen1{
+  position: absolute;
+  top: 70px;
+  left: 722px;
+  right: auto;
+  width: 1425px;
+  transform: translateX(-50%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.thuyen1.show{
+  opacity: 1;
+  visibility: visible;
+}
+
+.animation-description1{
+  font-style: italic;
+  position: relative;
+  margin: 0;                 
+  position: absolute;        
+  width: 800px;
+  min-height: 60px;
+  top: 840px;
+  left: 700px;
+  right: auto;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease, visibility 0s linear 0.8s;
+}
+
+.animation-description1.show{
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+.animation-sentence{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease, visibility 0s linear 0.8s;
+}
+
+.animation-sentence.show{
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+.lego-section {
+  min-height: 100px;
+  padding: 50px;
+}
+
